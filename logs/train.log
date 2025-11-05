@@ -1,0 +1,1 @@
+2025-11-05 22:00:45,852 - src.data_processing.data_collector - INFO - Data loaded from data/processed/market_data.csv. Shape: (1242, 51)
